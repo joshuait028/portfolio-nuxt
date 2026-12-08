@@ -28,7 +28,7 @@ watch(() => route.path, closeMenu)
     <div class="flex-1 navbar-brand">
       <NuxtLink class="navbar-item" to="/" aria-label="Joshua Arrogante home">
         <img
-          src="/images/arrogante-website-logo.svg"
+          src="/images/arrogante-website-logo-white.svg"
           alt="Logo"
         >
       </NuxtLink>
