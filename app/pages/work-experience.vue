@@ -56,8 +56,8 @@ const experiences: Experience[] = [
       <h1 class="main-title">Work Experience</h1>
 
       <p class="intro-text">
-        The roles and hands-on work where I have applied and grown my
-        skills in technology.
+        The roles where I have put my skills into practice, worked with
+        people, and kept growing along the way.
       </p>
     </section>
 
