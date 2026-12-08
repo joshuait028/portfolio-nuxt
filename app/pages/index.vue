@@ -40,6 +40,10 @@ useSeoMeta({
         <PageIcon class="home-button-icon" name="about" />
         About
       </NuxtLink>
+      <NuxtLink to="/work-experience.html" class="home-button">
+        <PageIcon class="home-button-icon" name="work" />
+        Experience
+      </NuxtLink>
       <NuxtLink to="/tech-stack.html" class="home-button">
         <PageIcon class="home-button-icon" name="tech" />
         Tech Stack

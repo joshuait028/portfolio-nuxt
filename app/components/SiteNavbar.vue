@@ -7,6 +7,7 @@ import type { PageIconName } from './PageIcon.vue'
 const navigationItems: { label: string, to: string, icon: PageIconName }[] = [
   { label: 'Home', to: '/', icon: 'home' },
   { label: 'About', to: '/about-me.html', icon: 'about' },
+  { label: 'Experience', to: '/work-experience.html', icon: 'work' },
   { label: 'Tech Stack', to: '/tech-stack.html', icon: 'tech' },
   { label: 'Certifications', to: '/certifications.html', icon: 'certifications' },
   { label: 'Contact', to: '/contact-me.html', icon: 'contact' }
