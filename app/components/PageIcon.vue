@@ -1,5 +1,5 @@
 <script setup lang="ts">
-export type PageIconName = 'home' | 'about' | 'work' | 'tech' | 'certifications' | 'contact' | 'wave'
+export type PageIconName = 'home' | 'about' | 'work' | 'tech' | 'certifications' | 'contact' | 'wave' | 'calendar'
 
 const props = defineProps<{
   name: PageIconName
@@ -16,6 +16,12 @@ const icons: Record<PageIconName, string[]> = {
   tech: ['m8 7-5 5 5 5', 'm16 7 5 5-5 5', 'm14 4-4 16'],
   certifications: ['M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z', 'M8.5 14 7 22l5-3 5 3-1.5-8'],
   contact: ['M3 5h18v14H3z', 'm3 6 9 7 9-7'],
+  calendar: [
+    'M8 2v4',
+    'M16 2v4',
+    'M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z',
+    'M3 10h18'
+  ],
   wave: [
     'M18 11V6a2 2 0 0 0-4 0',
     'M14 10V4a2 2 0 0 0-4 0v2',
