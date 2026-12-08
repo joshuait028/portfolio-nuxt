@@ -69,7 +69,7 @@ const certificates: Certificate[] = [
   {
     src: '/images/arrogante-certification-saylor-modern-database.jpg',
     alt: 'Modern Database Certificate',
-    name: 'Modern Database Certif9icate',
+    name: 'Modern Database Certificate',
     title: 'Modern Database Programming',
     verificationUrl: 'https://learn.saylor.org/admin/tool/certificate/index.php'
   }
