@@ -29,6 +29,8 @@ const technologies = [
 
 <template>
   <main class="tech">
+    <p class="tech-label">TECH STACK</p>
+
     <h1>Tech-Stack</h1>
 
     <p class="tech-text">

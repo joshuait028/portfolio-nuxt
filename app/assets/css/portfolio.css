@@ -336,7 +336,8 @@ body.fade-out{
   text-align:center;
 }
 
-.about-label{
+.about-label,
+.tech-label{
   color:#8f8f8f;
   font-size:13px;
   letter-spacing:2px;
