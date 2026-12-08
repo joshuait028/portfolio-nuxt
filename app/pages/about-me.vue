@@ -19,6 +19,8 @@ useSeoMeta({
 <template>
   <main class="about-wrapper">
     <section class="intro-section">
+      <p class="about-label">ABOUT</p>
+
       <h1 class="main-title">About Me</h1>
 
       <p class="intro-text">
