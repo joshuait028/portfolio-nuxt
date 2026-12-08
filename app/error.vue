@@ -39,6 +39,7 @@ function goHome() {
         {{ description }}
       </p>
       <button class="home-button error-home-button" type="button" @click="goHome">
+        <PageIcon class="home-button-icon" name="home" />
         Back to Home
       </button>
     </main>
