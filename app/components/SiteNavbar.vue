@@ -10,10 +10,6 @@ const navigationItems = [
   { label: 'Contact Me', to: '/contact-me.html' }
 ]
 
-const largeLogo = computed(() =>
-  route.path === '/' || route.path === '/tech-stack.html'
-)
-
 function isActive(to: string) {
   return route.path === to
 }
@@ -32,7 +28,6 @@ watch(() => route.path, closeMenu)
         <img
           src="/images/arrogante-website-logo.svg"
           alt="Logo"
-          :class="{ 'is-large': largeLogo }"
         >
       </NuxtLink>
     </div>
