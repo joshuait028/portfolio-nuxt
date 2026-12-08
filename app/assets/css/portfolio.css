@@ -145,18 +145,6 @@ body.fade-out{
   color:#000000;
 }
 
-.navbar .button.is-primary{
-  background:#ffffff;
-  color:#000000;
-  border:none;
-  border-radius:8px;
-}
-
-.navbar .button.is-primary:hover{
-  background:#5a5a5a;
-  color:white;
-}
-
 .navbar .navbar-menu .navbar-item{
   border-radius:8px;
 }

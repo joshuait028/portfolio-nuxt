@@ -57,12 +57,8 @@ watch(() => route.path, closeMenu)
       <ul class="menu menu-horizontal">
         <li v-for="item in navigationItems" :key="item.to">
           <NuxtLink
-            :class="[
-              item.to === '/contact-me.html'
-                ? 'button is-primary navbar-item'
-                : 'navbar-item',
-              { 'is-active': isActive(item.to) }
-            ]"
+            class="navbar-item"
+            :class="{ 'is-active': isActive(item.to) }"
             :to="item.to"
             :aria-current="isActive(item.to) ? 'page' : undefined"
             @click="closeMenu"
