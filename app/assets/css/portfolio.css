@@ -503,23 +503,23 @@ body.fade-out{
   display:flex;
   flex-wrap:wrap;
   justify-content:center;
-  gap:25px;
+  gap:20px;
 }
 
 .tech-card{
-  flex:1 1 150px;
-  max-width:180px;
+  flex:0 0 120px;
   background:#111;
   border:1px solid #222;
-  padding:20px;
+  padding:14px 8px;
   border-radius:10px;
   text-align:center;
+  font-size:14px;
 }
 
 .tech-card img{
-  width:60px;
-  height:60px;
-  margin-bottom:10px;
+  width:40px;
+  height:40px;
+  margin-bottom:8px;
 }
 
 /* CERT */
@@ -756,9 +756,13 @@ body.fade-out{
     flex-direction:column;
   }
 
+  .tech-card{
+    flex:0 0 auto;
+  }
+
   .tech-card img{
-    width:50px;
-    height:50px;
+    width:44px;
+    height:44px;
   }
 
   .footer{
@@ -785,10 +789,6 @@ body.fade-out{
 
   .cert-card{
     flex:1 1 100%;
-  }
-
-  .tech-card{
-    flex:1 1 45%;
   }
 
   .contact-button{
