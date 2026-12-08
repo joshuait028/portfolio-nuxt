@@ -60,7 +60,7 @@ function goHome() {
   margin-bottom: 24px;
   color: #fff;
   font-family: 'Syne', sans-serif;
-  font-size: clamp(5rem, 16vw, 9rem);
+  font-size: clamp(6rem, 22vw, 13rem);
   font-weight: 800;
   letter-spacing: -0.08em;
   line-height: 0.9;
