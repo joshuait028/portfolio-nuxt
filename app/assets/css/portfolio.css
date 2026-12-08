@@ -565,6 +565,17 @@ body.fade-out{
   border-radius:8px;
 }
 
+/* LAYOUT: keep the footer at the bottom of short pages */
+.site-layout{
+  display:flex;
+  flex-direction:column;
+  min-height:calc(100vh - 80px);
+}
+
+.site-content{
+  flex:1 0 auto;
+}
+
 /* FOOTER */
 .footer{
   border-top:1px solid #232323;

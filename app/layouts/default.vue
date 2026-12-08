@@ -1,5 +1,9 @@
 <template>
-  <SiteNavbar />
-  <slot />
-  <SiteFooter />
+  <div class="site-layout">
+    <SiteNavbar />
+    <div class="site-content">
+      <slot />
+    </div>
+    <SiteFooter />
+  </div>
 </template>
