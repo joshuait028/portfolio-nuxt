@@ -130,7 +130,7 @@ body.fade-out{
 .navbar .navbar-item,
 .navbar .navbar-link{
   color:#d4d4d4;
-  font-size:14px;
+  font-size:15px;
 }
 
 .navbar .navbar-item:hover{
@@ -288,6 +288,7 @@ body.fade-out{
 .home-text{
   max-width:700px;
   color:#8f8f8f;
+  font-size:18px;
   line-height:32px;
   margin-bottom:40px;
 }
@@ -410,7 +411,7 @@ body.fade-out{
 
 .contact-label{
   color:#8f8f8f;
-  font-size:12px;
+  font-size:13px;
   letter-spacing:2px;
   margin-bottom:16px;
 }
@@ -472,7 +473,6 @@ body.fade-out{
   max-width:700px;
   margin:0 auto 50px;
   line-height:32px;
-  font-size:14px;
   color:#8f8f8f;
 }
 
@@ -680,8 +680,8 @@ body.fade-out{
   }
 
   .home-text{
-    font-size:14px;
-    line-height:26px;
+    font-size:16px;
+    line-height:28px;
   }
 
   .home-buttons{
@@ -705,8 +705,8 @@ body.fade-out{
   .contact-text,
   .tech-text,
   .cert-text{
-    font-size:14px;
-    line-height:26px;
+    font-size:15px;
+    line-height:28px;
   }
 
   .intro-section{
@@ -746,7 +746,7 @@ body.fade-out{
   }
 
   .footer{
-    font-size:13px;
+    font-size:14px;
     padding:20px;
   }
 }
