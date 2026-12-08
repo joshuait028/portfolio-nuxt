@@ -17,7 +17,8 @@ const description = computed(() =>
 )
 
 useHead(() => ({
-  title: `${statusCode.value} | ${title.value}`
+  title: `${statusCode.value} | ${title.value}`,
+  bodyAttrs: { class: 'no-navbar' }
 }))
 
 function goHome() {
@@ -26,10 +27,8 @@ function goHome() {
 </script>
 
 <template>
-  <div>
-    <SiteNavbar />
-
-    <main class="error-section">
+  <div class="site-layout">
+    <main class="site-content error-section">
       <p class="error-code" aria-label="Error status code">
         {{ statusCode }}
       </p>
