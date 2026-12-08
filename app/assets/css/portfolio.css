@@ -327,6 +327,10 @@ body.fade-out{
   margin-bottom:20px;
 }
 
+.intro-section{
+  margin-bottom:56px;
+}
+
 .intro-text{
   max-width:700px;
   color:#8f8f8f;
@@ -360,21 +364,21 @@ body.fade-out{
 .mini-label{
   display:inline-block;
   color:#8f8f8f;
-  font-size:12px;
+  font-size:13px;
   letter-spacing:2px;
   margin-bottom:16px;
 }
 
 .about-card h2{
   font-family:'Syne', sans-serif;
-  font-size:22px;
+  font-size:26px;
   margin-bottom:16px;
 }
 
 .about-card p{
   color:#8f8f8f;
   line-height:30px;
-  font-size:14px;
+  font-size:16px;
 }
 
 .tag-container{
@@ -388,7 +392,7 @@ body.fade-out{
   padding:10px 16px;
   border:1px solid #2f2f2f;
   border-radius:999px;
-  font-size:12px;
+  font-size:14px;
 }
 
 .tag-item:hover{
@@ -703,6 +707,19 @@ body.fade-out{
   .cert-text{
     font-size:14px;
     line-height:26px;
+  }
+
+  .intro-section{
+    margin-bottom:40px;
+  }
+
+  .about-card p{
+    font-size:15px;
+    line-height:28px;
+  }
+
+  .about-card h2{
+    font-size:22px;
   }
 
   .about-grid,
