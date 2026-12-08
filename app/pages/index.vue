@@ -21,7 +21,7 @@ useSeoMeta({
     <div class="profile-container">
       <img
         src="/images/arrogante-website-profile.png"
-        alt="Joshua Picture"
+        alt="Joshua Roy Arrogante"
         class="profile-image"
       >
     </div>
