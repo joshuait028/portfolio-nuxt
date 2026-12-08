@@ -977,20 +977,53 @@ body.no-navbar .site-layout{
     font-size:22px;
   }
 
-  .experience-card{
+  /* Same specificity as the base rule so these actually apply */
+  .experience-timeline .experience-card{
     flex-direction:column;
     gap:16px;
-    margin-left:12px;
-    padding:24px;
+    margin:0 0 20px 10px;
+    padding:20px;
   }
 
+  .experience-logo{
+    width:44px;
+    height:44px;
+    padding:8px;
+    border-radius:12px;
+  }
+
+  /* Marker centred on the logo: 20px padding + 22px half-logo - 6px half-marker */
   .experience-timeline .d-timeline-middle{
-    margin-top:44px;
+    margin-top:36px;
   }
 
   .experience-marker{
     width:12px;
     height:12px;
+  }
+
+  .experience-header{
+    flex-direction:column;
+    gap:8px;
+  }
+
+  .about-card .experience-dates{
+    white-space:normal;
+    font-size:12px;
+  }
+
+  .about-card .experience-description{
+    margin-top:16px;
+  }
+
+  .experience-skills{
+    margin-top:20px;
+    padding-top:16px;
+  }
+
+  .experience-skill-list li{
+    padding:4px 10px;
+    font-size:12px;
   }
 
   .about-grid,
