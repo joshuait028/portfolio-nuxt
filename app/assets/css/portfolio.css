@@ -284,7 +284,7 @@ body.fade-out{
 
 .home-title{
   font-family:'Syne', sans-serif;
-  font-size:48px;
+  font-size:55px;
   margin-bottom:16px;
 }
 
@@ -431,7 +431,7 @@ body.fade-out{
 
 .contact-title{
   font-family:'Syne', sans-serif;
-  font-size:48px;
+  font-size:55px;
   margin-bottom:24px;
 }
 
@@ -488,7 +488,7 @@ body.fade-out{
 
 .tech h1{
   font-family:'Syne', sans-serif;
-  font-size:45px;
+  font-size:55px;
   margin-bottom:20px;
 }
 
@@ -617,17 +617,6 @@ body.fade-out{
     color: #000000;
   }
 
-  .home-title{
-    font-size:32px;
-  }
-
-  .main-title{
-    font-size:48px;
-  }
-
-  .cert-title{
-    font-size:40px;
-  }
 }
 
 .lightbox {
@@ -705,10 +694,6 @@ body.fade-out{
     height:180px;
   }
 
-  .home-title{
-    font-size:30px;
-  }
-
   .home-text{
     font-size:16px;
     line-height:28px;
@@ -724,6 +709,7 @@ body.fade-out{
     text-align:center;
   }
 
+  .home-title,
   .main-title,
   .contact-title,
   .cert-title,
@@ -785,13 +771,11 @@ body.fade-out{
 /* ================= TABLET ================= */
 @media screen and (min-width:768px) and (max-width:1024px){
 
-  .home-title{
-    font-size:40px;
-  }
-
+  .home-title,
   .main-title,
   .contact-title,
-  .cert-title{
+  .cert-title,
+  .tech h1{
     font-size:45px;
   }
 
