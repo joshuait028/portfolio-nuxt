@@ -954,6 +954,16 @@ body.no-navbar .site-layout{
     line-height:28px;
   }
 
+  .home-text,
+  .intro-text,
+  .contact-text,
+  .tech-text,
+  .cert-text{
+    text-align:justify;
+    text-align-last:center;
+    hyphens:auto;
+  }
+
   .intro-section{
     margin-bottom:40px;
   }
@@ -984,7 +994,10 @@ body.no-navbar .site-layout{
   }
 
   .about-grid,
-  .cert-grid,
+  .cert-grid{
+    flex-direction:column;
+  }
+
   .tech-grid{
     gap:14px;
   }
