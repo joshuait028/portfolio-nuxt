@@ -147,6 +147,7 @@ body.fade-out{
 
 .navbar .navbar-menu .navbar-item{
   border-radius:8px;
+  transition:background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Current page: white instead of Bulma's default blue */
