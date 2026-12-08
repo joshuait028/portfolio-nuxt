@@ -1,6 +1,7 @@
 <script setup lang="ts">
 definePageMeta({
-  hideNavbar: true
+  hideNavbar: true,
+  hideFooter: true
 })
 
 useHead({

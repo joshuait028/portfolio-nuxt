@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const showNavbar = computed(() => !route.meta.hideNavbar)
+const showFooter = computed(() => !route.meta.hideFooter)
 
 useHead({
   bodyAttrs: {
@@ -15,6 +16,6 @@ useHead({
     <div class="site-content">
       <slot />
     </div>
-    <SiteFooter />
+    <SiteFooter v-if="showFooter" />
   </div>
 </template>
