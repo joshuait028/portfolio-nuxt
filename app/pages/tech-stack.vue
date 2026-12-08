@@ -8,9 +8,9 @@ useHead({
 })
 
 useSeoMeta({
-  description: 'Explore the technologies Joshua Roy Arrogante is currently learning and working with, including HTML, CSS, JavaScript, Java, SQL, Git, GitHub, and VS Code.',
+  description: 'Explore the technologies Joshua Roy Arrogante is currently learning and working with, including HTML, CSS, JavaScript, Vue.js, Nuxt, Java, SQL, Git, GitHub, and VS Code.',
   ogTitle: 'Joshua Roy Arrogante | Tech Stack',
-  ogDescription: 'Explore the technologies Joshua Roy Arrogante is currently learning and working with, including HTML, CSS, JavaScript, Java, SQL, Git, GitHub, and VS Code.',
+  ogDescription: 'Explore the technologies Joshua Roy Arrogante is currently learning and working with, including HTML, CSS, JavaScript, Vue.js, Nuxt, Java, SQL, Git, GitHub, and VS Code.',
   ogType: 'website',
   twitterCard: 'summary'
 })
@@ -19,6 +19,8 @@ const technologies = [
   { name: 'HTML', image: '/images/html-logo.png', alt: 'HTML Logo' },
   { name: 'CSS', image: '/images/css-logo.png', alt: 'CSS Logo' },
   { name: 'JavaScript', image: '/images/javascript-logo.png', alt: 'JavaScript Logo' },
+  { name: 'Vue.js', image: '/images/vue-logo.png', alt: 'Vue.js Logo' },
+  { name: 'Nuxt', image: '/images/nuxt-logo.png', alt: 'Nuxt Logo' },
   { name: 'Java', image: '/images/java-logo.png', alt: 'Java Logo' },
   { name: 'SQL', image: '/images/mysql-logo.png', alt: 'MySQL Logo' },
   { name: 'Git', image: '/images/git-logo.png', alt: 'Git Logo' },
