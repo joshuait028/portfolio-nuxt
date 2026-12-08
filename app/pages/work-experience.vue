@@ -19,12 +19,33 @@ interface Experience {
   role: string
   company: string
   dates: string
-  description: string
+  current?: boolean
+  logo?: string
+  description?: string
+  skills?: string[]
 }
 
-// Newest first. Example entry:
-// { role: 'IT Intern', company: 'Company Name', dates: 'June 2025 – August 2025', description: 'What you did.' }
-const experiences: Experience[] = []
+// Newest first.
+const experiences: Experience[] = [
+  {
+    role: 'Agent',
+    company: 'TaskUs',
+    dates: 'August 2026 – Present',
+    current: true,
+    logo: '/images/taskus-logo.png',
+    description: 'Part of a customer support team focused on delivering fast, helpful, and friendly service to customers of the organization\'s global clients.',
+    skills: [
+      'Customer Service',
+      'Communication',
+      'Active Listening',
+      'Problem Solving',
+      'Empathy',
+      'Time Management',
+      'Multitasking',
+      'Attention to Detail'
+    ]
+  }
+]
 </script>
 
 <template>
@@ -40,18 +61,65 @@ const experiences: Experience[] = []
       </p>
     </section>
 
-    <section v-if="experiences.length" class="about-grid">
-      <div
-        v-for="experience in experiences"
+    <ul
+      v-if="experiences.length"
+      class="d-timeline d-timeline-vertical d-timeline-compact d-timeline-snap-icon experience-timeline"
+    >
+      <li
+        v-for="(experience, index) in experiences"
         :key="`${experience.company}-${experience.dates}`"
-        class="about-card wide-card"
       >
-        <span class="mini-label">{{ experience.dates }}</span>
-        <h2>{{ experience.role }}</h2>
-        <p class="experience-company">{{ experience.company }}</p>
-        <p>{{ experience.description }}</p>
-      </div>
-    </section>
+        <hr v-if="index > 0">
+
+        <div class="d-timeline-middle">
+          <span
+            class="experience-marker"
+            :class="{ 'is-current': experience.current }"
+            aria-hidden="true"
+          ></span>
+        </div>
+
+        <div class="d-timeline-end about-card experience-card">
+          <div v-if="experience.logo" class="experience-logo">
+            <img :src="experience.logo" :alt="`${experience.company} logo`">
+          </div>
+
+          <div class="experience-body">
+            <header class="experience-header">
+              <div>
+                <h2>{{ experience.role }}</h2>
+                <p class="experience-company">
+                  {{ experience.company }}
+                  <span v-if="experience.current" class="experience-current">
+                    <span class="experience-current-dot" aria-hidden="true"></span>
+                    Current
+                  </span>
+                </p>
+              </div>
+              <p class="experience-dates">
+                <PageIcon class="experience-dates-icon" name="calendar" />
+                {{ experience.dates }}
+              </p>
+            </header>
+
+            <p v-if="experience.description" class="experience-description">
+              {{ experience.description }}
+            </p>
+
+            <div v-if="experience.skills?.length" class="experience-skills">
+              <span class="mini-label">SKILLS</span>
+              <ul class="experience-skill-list">
+                <li v-for="skill in experience.skills" :key="skill">
+                  {{ skill }}
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <hr>
+      </li>
+    </ul>
 
     <p v-else class="experience-empty">
       Work experience details are coming soon.
