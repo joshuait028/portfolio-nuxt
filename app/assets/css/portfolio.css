@@ -394,6 +394,16 @@ body.fade-out{
   margin-bottom:16px;
 }
 
+.about-card .experience-company{
+  color:#d4d4d4;
+  margin-bottom:12px;
+}
+
+.experience-empty{
+  color:#8f8f8f;
+  text-align:center;
+}
+
 .about-card-icon{
   display:inline-block;
   width:0.9em;
