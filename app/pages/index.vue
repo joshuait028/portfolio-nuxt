@@ -36,15 +36,19 @@ useSeoMeta({
 
     <div class="home-buttons">
       <NuxtLink to="/about-me.html" class="home-button">
+        <PageIcon class="home-button-icon" name="about" />
         About
       </NuxtLink>
       <NuxtLink to="/tech-stack.html" class="home-button">
+        <PageIcon class="home-button-icon" name="tech" />
         Tech Stack
       </NuxtLink>
       <NuxtLink to="/certifications.html" class="home-button">
+        <PageIcon class="home-button-icon" name="certifications" />
         Certifications
       </NuxtLink>
       <NuxtLink to="/contact-me.html" class="home-button">
+        <PageIcon class="home-button-icon" name="contact" />
         Contact
       </NuxtLink>
     </div>

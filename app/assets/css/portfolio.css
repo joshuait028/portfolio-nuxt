@@ -310,6 +310,16 @@ body.fade-out{
   color:white;
   background:#111;
   text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+
+.home-button-icon{
+  width:18px;
+  height:18px;
+  flex-shrink:0;
 }
 
 .home-button:hover{
