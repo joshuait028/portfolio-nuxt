@@ -42,8 +42,6 @@ function goHome() {
         Back to Home
       </button>
     </main>
-
-    <SiteFooter />
   </div>
 </template>
 
