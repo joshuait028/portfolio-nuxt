@@ -450,6 +450,16 @@ body.fade-out{
   background:#111;
   color:white;
   text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+
+.contact-icon{
+  width:20px;
+  height:20px;
+  flex-shrink:0;
 }
 
 .contact-button:hover{

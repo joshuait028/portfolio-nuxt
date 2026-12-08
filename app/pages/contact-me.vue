@@ -29,9 +29,9 @@ useSeoMeta({
     </p>
 
     <div class="contact-links">
-      <ContactLink href="https://github.com/joshuait028" label="GitHub" />
-      <ContactLink href="https://www.instagram.com/joshiedocchi/" label="Instagram" />
-      <ContactLink href="https://www.linkedin.com/in/joshua-tolentino-22a031354/" label="LinkedIn" />
+      <ContactLink href="https://github.com/joshuait028" label="GitHub" platform="github" />
+      <ContactLink href="https://www.instagram.com/joshiedocchi/" label="Instagram" platform="instagram" />
+      <ContactLink href="https://www.linkedin.com/in/joshua-tolentino-22a031354/" label="LinkedIn" platform="linkedin" />
     </div>
   </main>
 </template>
