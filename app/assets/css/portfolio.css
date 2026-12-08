@@ -586,6 +586,15 @@ body.fade-out{
   flex:1 0 auto;
 }
 
+/* Pages without the fixed navbar don't need the space reserved for it */
+body.no-navbar{
+  padding-top:0;
+}
+
+body.no-navbar .site-layout{
+  min-height:100vh;
+}
+
 /* FOOTER */
 .footer{
   border-top:1px solid #232323;

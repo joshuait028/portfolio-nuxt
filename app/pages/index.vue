@@ -1,4 +1,8 @@
 <script setup lang="ts">
+definePageMeta({
+  hideNavbar: true
+})
+
 useHead({
   title: 'Joshua Roy Arrogante | Web Portfolio'
 })

@@ -1,6 +1,17 @@
+<script setup lang="ts">
+const route = useRoute()
+const showNavbar = computed(() => !route.meta.hideNavbar)
+
+useHead({
+  bodyAttrs: {
+    class: computed(() => (showNavbar.value ? '' : 'no-navbar'))
+  }
+})
+</script>
+
 <template>
   <div class="site-layout">
-    <SiteNavbar />
+    <SiteNavbar v-if="showNavbar" />
     <div class="site-content">
       <slot />
     </div>
