@@ -986,12 +986,11 @@ body.no-navbar .site-layout{
   .about-grid,
   .cert-grid,
   .tech-grid{
-    flex-direction:column;
+    gap:14px;
   }
 
   .about-card,
   .cert-card,
-  .tech-card,
   .contact-button{
     width:100%;
     max-width:100%;
@@ -1002,7 +1001,8 @@ body.no-navbar .site-layout{
   }
 
   .tech-card{
-    flex:0 0 auto;
+    flex:0 0 calc(50% - 7px);
+    max-width:160px;
   }
 
   .tech-card img{
