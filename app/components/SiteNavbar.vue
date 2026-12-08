@@ -25,7 +25,7 @@ const navigationItems = [
     icon: ['M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Z', 'M8.5 14 7 22l5-3 5 3-1.5-8']
   },
   {
-    label: 'Contact Me',
+    label: 'Contact',
     to: '/contact-me.html',
     icon: ['M3 5h18v14H3z', 'm3 6 9 7 9-7']
   }
