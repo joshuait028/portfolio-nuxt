@@ -53,21 +53,21 @@ useSeoMeta({
 
 const certificates: Certificate[] = [
   {
-    src: '/images/arrogante-word-cert.png',
+    src: '/images/arrogante-word-cert.webp',
     alt: 'Word Certificate',
     name: 'Microsoft Word Certificate',
     title: 'Word MS',
     verificationUrl: 'https://www.certiport.com/portal/pages/credentialverification.aspx'
   },
   {
-    src: '/images/arrogante-java-cert.png',
+    src: '/images/arrogante-java-cert.webp',
     alt: 'Java Certificate',
     name: 'Java Programming Certificate',
     title: 'Java Programming',
     verificationUrl: 'https://www.certiport.com/portal/pages/credentialverification.aspx'
   },
   {
-    src: '/images/arrogante-certification-saylor-modern-database.jpg',
+    src: '/images/arrogante-certification-saylor-modern-database.webp',
     alt: 'Modern Database Certificate',
     name: 'Modern Database Certificate',
     title: 'Modern Database Programming',

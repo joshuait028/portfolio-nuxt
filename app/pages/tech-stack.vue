@@ -18,14 +18,14 @@ useSeoMeta({
 const technologies = [
   { name: 'HTML', image: '/images/html-logo.png', alt: 'HTML Logo' },
   { name: 'CSS', image: '/images/css-logo.png', alt: 'CSS Logo' },
-  { name: 'JavaScript', image: '/images/javascript-logo.png', alt: 'JavaScript Logo' },
-  { name: 'Vue.js', image: '/images/vue-logo.png', alt: 'Vue.js Logo' },
-  { name: 'Nuxt', image: '/images/nuxt-logo.png', alt: 'Nuxt Logo' },
-  { name: 'Java', image: '/images/java-logo.png', alt: 'Java Logo' },
-  { name: 'SQL', image: '/images/mysql-logo.png', alt: 'MySQL Logo' },
-  { name: 'Git', image: '/images/git-logo.png', alt: 'Git Logo' },
-  { name: 'GitHub', image: '/images/github-logo.png', alt: 'GitHub Logo' },
-  { name: 'VS Code', image: '/images/visual-studio-code-logo.png', alt: 'VS Code Logo' }
+  { name: 'JavaScript', image: '/images/javascript-logo.webp', alt: 'JavaScript Logo' },
+  { name: 'Vue.js', image: '/images/vue-logo.webp', alt: 'Vue.js Logo' },
+  { name: 'Nuxt', image: '/images/nuxt-logo.webp', alt: 'Nuxt Logo' },
+  { name: 'Java', image: '/images/java-logo.webp', alt: 'Java Logo' },
+  { name: 'SQL', image: '/images/mysql-logo.webp', alt: 'MySQL Logo' },
+  { name: 'Git', image: '/images/git-logo.webp', alt: 'Git Logo' },
+  { name: 'GitHub', image: '/images/github-logo.webp', alt: 'GitHub Logo' },
+  { name: 'VS Code', image: '/images/visual-studio-code-logo.webp', alt: 'VS Code Logo' }
 ]
 </script>
 

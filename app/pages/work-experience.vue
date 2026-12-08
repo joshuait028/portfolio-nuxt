@@ -32,7 +32,7 @@ const experiences: Experience[] = [
     company: 'TaskUs',
     dates: 'August 2026 – Present',
     current: true,
-    logo: '/images/taskus-logo.png',
+    logo: '/images/taskus-logo.webp',
     description: 'Part of a customer support team focused on delivering fast, helpful, and friendly service to customers of the organization\'s global clients.',
     skills: [
       'Customer Service',

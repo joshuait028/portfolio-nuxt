@@ -21,7 +21,7 @@ useSeoMeta({
   <main class="home-section">
     <div class="profile-container">
       <img
-        src="/images/arrogante-website-profile.png"
+        src="/images/arrogante-website-profile.webp"
         alt="Joshua Roy Arrogante"
         class="profile-image"
       >
