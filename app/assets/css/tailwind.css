@@ -1,0 +1,16 @@
+/*
+  Tailwind + daisyUI, set up to sit underneath the site's own CSS:
+  - No Tailwind preflight (reset), so Bulma and portfolio.css keep their look.
+  - Everything lives in cascade layers, so unlayered portfolio.css always wins.
+  - daisyUI classes use a "d-" prefix (e.g. d-timeline) so they never collide
+    with existing class names like .navbar or .menu.
+  - Only the components listed in `include` are generated.
+*/
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@plugin "daisyui" {
+  prefix: "d-";
+  include: timeline;
+  themes: dark --default;
+}
