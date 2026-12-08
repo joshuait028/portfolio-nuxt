@@ -42,7 +42,7 @@ useSeoMeta({
         </p>
       </AboutInfoCard>
 
-      <AboutInfoCard label="Professional Aspirations" title="Career Goals">
+      <AboutInfoCard label="PROFESSIONAL ASPIRATIONS" title="Career Goals">
         <p>
           As an Information Technology student, I aspire to build a
           successful career in both networking and web development. I aim
@@ -54,7 +54,7 @@ useSeoMeta({
         </p>
       </AboutInfoCard>
 
-      <AboutInfoCard label="Hobbies" title="Hobbies">
+      <AboutInfoCard label="HOBBIES" title="Hobbies">
         <div class="tag-container">
           <span class="tag-item">Gaming</span>
           <span class="tag-item">Long Rides/Travelling</span>
