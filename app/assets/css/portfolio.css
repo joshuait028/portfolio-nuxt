@@ -406,6 +406,14 @@ body.fade-out{
   margin-bottom:16px;
 }
 
+.about-card-icon{
+  display:inline-block;
+  width:0.9em;
+  height:0.9em;
+  margin-left:6px;
+  vertical-align:-0.1em;
+}
+
 .about-card h2{
   font-family:'Syne', sans-serif;
   font-size:26px;

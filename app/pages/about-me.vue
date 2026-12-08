@@ -32,7 +32,7 @@ useSeoMeta({
     </section>
 
     <section class="about-grid">
-      <AboutInfoCard label="INTRODUCTION" title="Hello, I'm Joshua Arrogante 👋" wide>
+      <AboutInfoCard label="INTRODUCTION" title="Hello, I'm Joshua Arrogante" icon="wave" wide>
         <p>
           I am Joshua Roy Arrogante, 20 years old, born on February 15,
           2006. I am an easy-going person and I am always open to learning
