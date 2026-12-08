@@ -5,7 +5,7 @@ const props = defineProps<{
   error: NuxtError
 }>()
 
-const statusCode = computed(() => props.error.statusCode ?? 500)
+const statusCode = computed(() => props.error.status ?? 500)
 const isNotFound = computed(() => statusCode.value === 404)
 const title = computed(() =>
   isNotFound.value ? 'Page Not Found' : 'Something went wrong'
@@ -22,7 +22,7 @@ useHead(() => ({
 }))
 
 function goHome() {
-  clearError({ redirect: '/' })
+  void clearError({ redirect: '/' })
 }
 </script>
 
