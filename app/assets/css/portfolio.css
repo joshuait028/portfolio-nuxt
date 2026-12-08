@@ -596,6 +596,16 @@ body.fade-out{
   flex:1 0 auto;
 }
 
+/* Let the home section fill the space above the footer so it centers vertically */
+.site-content:has(> .home-section){
+  display:flex;
+  flex-direction:column;
+}
+
+.site-content > .home-section{
+  flex:1 0 auto;
+}
+
 /* Pages without the fixed navbar don't need the space reserved for it */
 body.no-navbar{
   padding-top:0;
