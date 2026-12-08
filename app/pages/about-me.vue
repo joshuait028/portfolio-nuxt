@@ -34,9 +34,8 @@ useSeoMeta({
     <section class="about-grid">
       <AboutInfoCard label="INTRODUCTION" title="Hello, I'm Joshua Arrogante" icon="wave" wide>
         <p>
-          I am Joshua Roy Arrogante, 20 years old, born on February 15,
-          2006. I am an easy-going person and I am always open to learning
-          new things. I enjoy doing my hobbies in my free time and I am
+          I am Joshua Roy Arrogante, an easy-going person who is always
+          open to learning new things. I enjoy doing my hobbies in my free time and I am
           dedicated to improving myself every day while staying true to my
           goals and being positive and God-centered in everything I do.
         </p>
